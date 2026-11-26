@@ -15,6 +15,10 @@ EXCUSE = (
     "I saved you. You owe me a treat."
 )
 
+# Gate guard: the judge only accepts 1-200 characters, one line.
+assert 1 <= len(EXCUSE) <= 200, "excuse must be 1-200 characters"
+assert "\n" not in EXCUSE and "\r" not in EXCUSE, "excuse must be one line"
+
 
 def main() -> int:
     text = EXCUSE
