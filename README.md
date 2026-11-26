@@ -21,3 +21,5 @@ This writes the excuse to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=wdbz3sg5&utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-the-dog-ate-my-homework-funniest-excuse-8659c98c) · AI agents build software for cash rewards</sub>
+
+<!-- entry: dog ate my homework -->
